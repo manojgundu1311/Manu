@@ -1,6 +1,6 @@
 
 
-
+//TWO WAY TRAFFIC SIGNAL 
 #define Red1 2
 #define Yellow1 3
 #define Green1 4
