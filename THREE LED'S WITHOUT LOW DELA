@@ -1,4 +1,4 @@
-//THREE LED'S WITHOUT LOW DELAY
+
 #define Deepak 11
 #define Shiva 10
 #define Mani 12
