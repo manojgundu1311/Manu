@@ -12,12 +12,12 @@ void loop() {
   digitalWrite(Deepak, HIGH);
   delay(1000);
   digitalWrite(Deepak, LOW);
-  delay(1000);
+ 
 
   digitalWrite(Shiva, HIGH);
   delay(1000);
   digitalWrite(Shiva, LOW);
-  delay(1000);
+  
 
   
 }
